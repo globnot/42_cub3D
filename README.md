@@ -1,6 +1,6 @@
-# cub3D
-
 *This project has been created as part of the 42 curriculum by aborda and makui.*
+
+# cub3D
 
 ---
 
@@ -16,7 +16,7 @@
 
 ### Features
 
-- **Real-time raycasting rendering** using the DDA algorithm, with perpendicular distance correction (no fisheye effect)
+- **Real-time raycasting rendering** using the DDA algorithm
 - **Texture mapping**: independent wall textures for each facing direction (North, South, East, West), loaded from XPM files
 - **Configurable floor and ceiling colors** through the scene file
 - **Smooth movement**: WASD navigation and view rotation with the arrow keys, with wall collisions and a 60 FPS frame cap
@@ -43,7 +43,6 @@ The map always comes last and may only contain: `0` (floor), `1` (wall), `N`/`S`
 ### Prerequisites
 
 - `cc`, `make`
-- X11 development libraries (Linux): `xorg`, `libxext-dev`
 - **libft** and **MiniLibX** are included as git submodules
 
 ### Compilation
@@ -116,9 +115,3 @@ AI (Claude) was used as a development assistant on this project, alongside peer-
 - **Reasoning and debugging**: guided analysis of parsing edge cases and error handling
 
 **Important** : AI **was never used to generate complete code**. All the code was written manually, with AI serving solely as an educational guide to understand concepts and improve reasoning.
-
----
-
-## Authors
-
-**Antoine Borda (aborda)** & **Marc Kui (makui)** — École 42 Paris
