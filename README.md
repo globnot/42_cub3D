@@ -104,7 +104,7 @@ A collection of test scenes is provided in `maps/valid_maps/` and `maps/invalid_
 ### Documentation and references
 
 - [Lode Vandevenne's raycasting tutorial](https://lodev.org/cgtutor/raycasting.html) — the reference for the DDA raycasting algorithm used here
-- [MiniLibX documentation](https://harm-smits.github.io/42docs/libs/minilibx)
+- [Super Fast Ray Casting in Tiled Worlds using DDA by javidx9](https://www.youtube.com/watch?v=NbSee-XM7WA)- [MiniLibX documentation](https://harm-smits.github.io/42docs/libs/minilibx)
 - Official project subject: `en.subject.pdf`
 - 42 Norm: `fr.norme.pdf`
 
